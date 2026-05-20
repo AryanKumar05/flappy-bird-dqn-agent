@@ -112,6 +112,3 @@ Hyperparameters are stored in `parameters.yaml`. The current configuration inclu
 - Expand to Double DQN or Dueling DQN variants
 - Add unit tests for replay memory and config loading
 
-## Resume-ready summary
-
-Built a Deep Q-Network agent in PyTorch for Flappy Bird using replay memory, target network synchronization, and epsilon-greedy exploration; trained and evaluated the model in a custom Gymnasium environment while structuring the project for reproducible experimentation.
